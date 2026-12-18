@@ -1,0 +1,109 @@
+size,case,algorithm,cn_c,cy_c
+1000,random,Bubble Sort,498452.25,745557.66
+1000,random,Shaker Sort,378285.48,745557.66
+1000,random,Natural Two-Way Merge Sort,18403.48,32330.00
+1000,sorted,Bubble Sort,999,0
+1000,reversed,Bubble Sort,499500,1498500
+1000,sorted,Shaker Sort,999,0
+1000,reversed,Shaker Sort,499500,1498500
+1000,sorted,Natural Two-Way Merge Sort,999,5000
+1000,reversed,Natural Two-Way Merge Sort,15921,35000
+2000,random,Bubble Sort,1997388.13,3002053.98
+2000,random,Shaker Sort,1511431.18,3002053.98
+2000,random,Natural Two-Way Merge Sort,40434.97,70000.00
+2000,sorted,Bubble Sort,1999,0
+2000,reversed,Bubble Sort,1999000,5997000
+2000,sorted,Shaker Sort,1999,0
+2000,reversed,Shaker Sort,1999000,5997000
+2000,sorted,Natural Two-Way Merge Sort,1999,10000
+2000,reversed,Natural Two-Way Merge Sort,34852,76000
+3000,random,Bubble Sort,4496025.57,6727952.31
+3000,random,Shaker Sort,3388128.95,6727952.31
+3000,random,Natural Two-Way Merge Sort,65722.30,114000.00
+3000,sorted,Bubble Sort,2999,0
+3000,reversed,Bubble Sort,4498500,13495500
+3000,sorted,Shaker Sort,2999,0
+3000,reversed,Shaker Sort,4498500,13495500
+3000,sorted,Natural Two-Way Merge Sort,2999,15000
+3000,reversed,Natural Two-Way Merge Sort,55815,123000
+4000,random,Bubble Sort,7994133.72,11991839.19
+4000,random,Shaker Sort,6016833.84,11991839.19
+4000,random,Natural Two-Way Merge Sort,88876.74,152000.00
+4000,sorted,Bubble Sort,3999,0
+4000,reversed,Bubble Sort,7998000,23994000
+4000,sorted,Shaker Sort,3999,0
+4000,reversed,Shaker Sort,7998000,23994000
+4000,sorted,Natural Two-Way Merge Sort,3999,20000
+4000,reversed,Natural Two-Way Merge Sort,75715,164000
+5000,random,Bubble Sort,12493058.50,18729179.97
+5000,random,Shaker Sort,9396805.21,18729179.97
+5000,random,Natural Two-Way Merge Sort,119288.21,205000.00
+5000,sorted,Bubble Sort,4999,0
+5000,reversed,Bubble Sort,12497500,37492500
+5000,sorted,Shaker Sort,4999,0
+5000,reversed,Shaker Sort,12497500,37492500
+5000,sorted,Natural Two-Way Merge Sort,4999,25000
+5000,reversed,Natural Two-Way Merge Sort,99790,220000
+6000,random,Bubble Sort,17991605.64,26986504.92
+6000,random,Shaker Sort,13534294.13,26986504.92
+6000,random,Natural Two-Way Merge Sort,143426.25,246000.00
+6000,sorted,Bubble Sort,5999,0
+6000,reversed,Bubble Sort,17997000,53991000
+6000,sorted,Shaker Sort,5999,0
+6000,reversed,Shaker Sort,17997000,53991000
+6000,sorted,Natural Two-Way Merge Sort,5999,30000
+6000,reversed,Natural Two-Way Merge Sort,120642,264000
+7000,random,Bubble Sort,24489791.91,36683070.81
+7000,random,Shaker Sort,18408973.72,36683070.81
+7000,random,Natural Two-Way Merge Sort,168701.15,287000.00
+7000,sorted,Bubble Sort,6999,0
+7000,reversed,Bubble Sort,24496500,73489500
+7000,sorted,Shaker Sort,6999,0
+7000,reversed,Shaker Sort,24496500,73489500
+7000,sorted,Natural Two-Way Merge Sort,6999,35000
+7000,reversed,Natural Two-Way Merge Sort,141614,308000
+8000,random,Bubble Sort,31988518.62,48002049.93
+8000,random,Shaker Sort,24084062.27,48002049.93
+8000,random,Natural Two-Way Merge Sort,193791.70,328000.00
+8000,sorted,Bubble Sort,7999,0
+8000,reversed,Bubble Sort,31996000,95988000
+8000,sorted,Shaker Sort,7999,0
+8000,reversed,Shaker Sort,31996000,95988000
+8000,sorted,Natural Two-Way Merge Sort,7999,40000
+8000,reversed,Natural Two-Way Merge Sort,163442,352000
+9000,random,Bubble Sort,40487674.20,60712942.92
+9000,random,Shaker Sort,30441997.03,60712942.92
+9000,random,Natural Two-Way Merge Sort,233571.14,396000.00
+9000,sorted,Bubble Sort,8999,0
+9000,reversed,Bubble Sort,40495500,121486500
+9000,sorted,Shaker Sort,8999,0
+9000,reversed,Shaker Sort,40495500,121486500
+9000,sorted,Natural Two-Way Merge Sort,8999,45000
+9000,reversed,Natural Two-Way Merge Sort,192805,423000
+10000,random,Bubble Sort,49983419.77,74953352.76
+10000,random,Shaker Sort,37599599.72,74953352.76
+10000,random,Natural Two-Way Merge Sort,258613.58,440000.00
+10000,sorted,Bubble Sort,9999,0
+10000,reversed,Bubble Sort,49995000,149985000
+10000,sorted,Shaker Sort,9999,0
+10000,reversed,Shaker Sort,49995000,149985000
+10000,sorted,Natural Two-Way Merge Sort,9999,50000
+10000,reversed,Natural Two-Way Merge Sort,214593,470000
+25000,random,Bubble Sort,312460537.91,468369838.29
+25000,random,Shaker Sort,234603010.13,468369838.29
+25000,random,Natural Two-Way Merge Sort,704211.33,1175000.00
+25000,sorted,Bubble Sort,24999,0
+25000,reversed,Bubble Sort,312487500,937462500
+25000,sorted,Shaker Sort,24999,0
+25000,reversed,Shaker Sort,312487500,937462500
+25000,sorted,Natural Two-Way Merge Sort,24999,125000
+25000,reversed,Natural Two-Way Merge Sort,578740,1250000
+50000,random,Bubble Sort,1249919471.48,1874043009.99
+50000,random,Shaker Sort,938200830.52,1874043009.99
+50000,random,Natural Two-Way Merge Sort,1508580.08,2500000.00
+50000,sorted,Bubble Sort,49999,0
+50000,reversed,Bubble Sort,1249975000,3749925000
+50000,sorted,Shaker Sort,49999,0
+50000,reversed,Shaker Sort,1249975000,3749925000
+50000,sorted,Natural Two-Way Merge Sort,49999,250000
+50000,reversed,Natural Two-Way Merge Sort,1232495,2650000
